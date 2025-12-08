@@ -8356,7 +8356,7 @@ footer .tiny-border span {
 .sw-overlay{
     position: absolute;
     width: 100%;
-    height: 100%;
+    height: 75%;
     left:0;
     top: 0;
 }
